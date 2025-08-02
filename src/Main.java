@@ -27,6 +27,15 @@ public class Main {
 
         System.out.println("Минимальная сумма трат за неделю составила " + minExpense + " рублей.");
         System.out.println("Максимальная сумма трат за неделю составила " + maxExpense + " рублей.");
+
+        System.out.println(" Задача 3 ");
+        int[] expensesB = {10245, 45678, 27489, 37568, 22989};
+        total = 0;
+        for (int expense : expensesB) {
+            total += expense;
+        }
+        double average = (double) total / expensesB.length;
+        System.out.println("Средняя сумма трат за месяц составила " + average + " рублей.");
     }
 }
 
