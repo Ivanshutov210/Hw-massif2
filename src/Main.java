@@ -9,5 +9,22 @@ public class Main {
             total += expense;
         }
         System.out.println("Сумма трат за месяц составила " + total + " рублей.");
+
+
+        int[] expensesA = {10658, 20579, 15678, 30453, 25567};
+        int minExpense = expensesA[0];
+        int maxExpense = expensesA[0];
+
+        for (int expense : expensesA) {
+            if (expense < minExpense) {
+                minExpense = expense;
+            }
+            if (expense > maxExpense) {
+                maxExpense = expense;
+            }
+        }
+
+        System.out.println("Минимальная сумма трат за неделю составила " + minExpense + " рублей.");
+        System.out.println("Максимальная сумма трат за неделю составила " + maxExpense + " рублей.");
     }
 }
