@@ -36,8 +36,15 @@ public class Main {
         }
         double average = (double) total / expensesB.length;
         System.out.println("Средняя сумма трат за месяц составила " + average + " рублей.");
+
+        System.out.println("Задача  4");
+        char[] reverseFullName = { 'n', 'a', 'v', 'I', ' ', 'v', 'o', 't', 'u', 'h', 'S'};
+        for (int i = reverseFullName.length - 1; i >= 0; i--) {
+            System.out.print(reverseFullName[i]);
+        }
     }
 }
+
 
 
 
