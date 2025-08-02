@@ -38,9 +38,19 @@ public class Main {
         System.out.println("Средняя сумма трат за месяц составила " + average + " рублей.");
 
         System.out.println("Задача  4");
-        char[] reverseFullName = { 'n', 'a', 'v', 'I', ' ', 'v', 'o', 't', 'u', 'h', 'S'};
-        for (int i = reverseFullName.length - 1; i >= 0; i--) {
-            System.out.print(reverseFullName[i]);
+        char[] reverseFullName = { 'n', 'a', 'v', 'I', ' ', 'v', 'o', 'n', 'a', 'v', 'I'};
+        int left = 0;
+        int right = reverseFullName.length - 1;
+
+        while (left < right) {
+            char temp = reverseFullName[left];
+            reverseFullName[left] = reverseFullName[right];
+            reverseFullName[right] = temp;
+            left++;
+            right--;
+        }
+        for (char c : reverseFullName) {
+            System.out.print(c);
         }
     }
 }
